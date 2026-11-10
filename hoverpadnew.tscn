@@ -1,3 +1,5 @@
 [gd_scene format=3 uid="uid://xudus1wxvevu"]
 
 [node name="Area2D" type="Area2D" unique_id=226638226]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1174071750]

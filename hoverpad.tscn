@@ -1,7 +1,23 @@
 [gd_scene format=3 uid="uid://rads08ng5v2c"]
 
-[ext_resource type="PackedScene" uid="uid://rads08ng5v2c" path="res://hoverpad.tscn" id="1_20c8b"]
+[ext_resource type="Texture2D" uid="uid://22s601bcea3f" path="res://Assets/Items/Boxes/Box1/Idle.png" id="1_1k3sq"]
+[ext_resource type="Script" uid="uid://cxu18damu4cyb" path="res://hoverpad.gd" id="1_20c8b"]
 
-[node name="Area2D" type="Area2D" unique_id=890513504]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xt6w1"]
+size = Vector2(20, 66)
 
-[node name="HoverPad" parent="." unique_id=631852977 instance=ExtResource("1_20c8b")]
+[node name="Sprite2D" type="Sprite2D" unique_id=2065448464]
+texture = ExtResource("1_1k3sq")
+
+[node name="HoverArea2D" type="Area2D" parent="." unique_id=1199503065]
+collision_layer = 2
+script = ExtResource("1_20c8b")
+metadata/_custom_type_script = "uid://cxu18damu4cyb"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HoverArea2D" unique_id=743153445]
+visibility_layer = 2
+position = Vector2(0, -23)
+shape = SubResource("RectangleShape2D_xt6w1")
+debug_color = Color(1, 0.4117647, 0.7058824, 0.50980395)
+
+[connection signal="body_entered" from="HoverArea2D" to="HoverArea2D" method="_hoverpad_area_entered"]
