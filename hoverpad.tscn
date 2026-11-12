@@ -10,7 +10,8 @@ size = Vector2(20, 66)
 texture = ExtResource("1_1k3sq")
 
 [node name="HoverArea2D" type="Area2D" parent="." unique_id=1199503065]
-collision_layer = 2
+collision_layer = 3
+collision_mask = 3
 script = ExtResource("1_20c8b")
 metadata/_custom_type_script = "uid://cxu18damu4cyb"
 
