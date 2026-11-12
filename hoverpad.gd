@@ -10,7 +10,6 @@ func _ready() -> void:
 	#hoverpad_area_entered.emit()
 
 func _hoverpad_area_entered(object: Node2D) -> void:
-	print("it exists")
 	if object.is_in_group("players") && object is CharacterBody2D:
 		print("test")
 		if speed.y < 0.0:

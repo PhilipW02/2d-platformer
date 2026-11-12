@@ -17,7 +17,7 @@ var wind_velocity: Vector2 = Vector2.ZERO
 
 func _ready() -> void:
 	TPIndicator.visible = false
-
+	
 var istagger = false:
 	set(value):
 		istagger = value
