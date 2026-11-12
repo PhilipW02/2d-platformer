@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://cxu18damu4cyb" path="res://hoverpad.gd" id="1_20c8b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xt6w1"]
-size = Vector2(20, 66)
+size = Vector2(20, 5)
 
 [node name="Sprite2D" type="Sprite2D" unique_id=2065448464]
 texture = ExtResource("1_1k3sq")
@@ -13,11 +13,12 @@ texture = ExtResource("1_1k3sq")
 collision_layer = 3
 collision_mask = 3
 script = ExtResource("1_20c8b")
+speed = Vector2(0, -300)
 metadata/_custom_type_script = "uid://cxu18damu4cyb"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HoverArea2D" unique_id=743153445]
 visibility_layer = 2
-position = Vector2(0, -23)
+position = Vector2(0, -8)
 shape = SubResource("RectangleShape2D_xt6w1")
 debug_color = Color(1, 0.4117647, 0.7058824, 0.50980395)
 

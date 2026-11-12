@@ -36,7 +36,6 @@ func get_tagged() -> void:
 	istagger = true
 	can_tag = false
 	hit.play()
-	print(velocity.y, oldtaggervely)
 	if velocity.y > 5:
 		hitPart.emitting = true
 
@@ -46,18 +45,15 @@ func _on_touch_box_body_entered(body: Node2D) -> void:
 		return
 		
 	if body.is_in_group("players"):
-		print('im player', player_number, ', istagger = ', istagger, ', can_tag = ', can_tag)	
 		if istagger && can_tag:
 			can_tag = false
 			istagger = false
-			print("Tagger: ", body.name)
 			if body.has_method("get_tagged"):
 				body.get_tagged()
 		
 func _on_touch_box_body_exited(body: Node2D) -> void:
 	if body.is_in_group("players"):
 		if istagger:
-			print("Tagger ready to tag again.")
 			can_tag = true
 
 # Movement	
