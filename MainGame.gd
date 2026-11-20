@@ -21,7 +21,7 @@ func tagged(tagger, player_number):
 # Additions
 # working Timer [DONE]
 # Teleport appear timer (random?) [DONE]
-# make timer transparent-ish when player is close
+# make timer transparent-ish when player is close [DONE]
 
 # Things to fix
 # entered_teleporter prints even when teleporter is not visible [FIXED]

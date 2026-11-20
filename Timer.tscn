@@ -4,6 +4,9 @@
 [ext_resource type="Script" uid="uid://bo1g22oru7wu5" path="res://timer.gd" id="2_kkeil"]
 [ext_resource type="Texture2D" uid="uid://d2yc3per6lk1e" path="res://Assets/time-0001-Sheet.png" id="3_kkeil"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kkeil"]
+size = Vector2(130, 55)
+
 [node name="Timer" type="Node2D" unique_id=1934464198]
 script = ExtResource("2_kkeil")
 
@@ -37,4 +40,14 @@ hframes = 10
 [node name="Timer" type="Timer" parent="." unique_id=1293629985]
 autostart = true
 
+[node name="Area2D" type="Area2D" parent="." unique_id=1859931645]
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1143201177]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_kkeil")
+debug_color = Color(1, 0.73333335, 0, 0.41960785)
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

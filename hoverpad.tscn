@@ -18,7 +18,7 @@ metadata/_custom_type_script = "uid://cxu18damu4cyb"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HoverArea2D" unique_id=743153445]
 visibility_layer = 2
-position = Vector2(0, -8)
+position = Vector2(0, 7)
 shape = SubResource("RectangleShape2D_xt6w1")
 debug_color = Color(1, 0.4117647, 0.7058824, 0.50980395)
 

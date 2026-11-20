@@ -34,3 +34,10 @@ func _on_timer_timeout() -> void:
 		seconds = 60
 		minutes -= 1
 		#print(minutes)
+
+
+func _on_area_2d_body_entered(body: Node2D) -> void:
+	if body.is_in_group("players") && body is CharacterBody2D:create_tween().tween_property(self,"modulate:a",0.5,0.15)
+
+func _on_area_2d_body_exited(body: Node2D) -> void:
+	if body.is_in_group("players") && body is CharacterBody2D:create_tween().tween_property(self,"modulate:a",1,0.15)
