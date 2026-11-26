@@ -41,7 +41,7 @@ func _physics_process(delta):
 		teleport_player.global_position = teleport_target
 		teleporting = false
 		teleport_player.get_child(0).visible = true
-		teleport_player.get_child(1).visible = true
+		if teleport_player.istagger: teleport_player.get_child(1).visible = true
 		teleport_player.get_child(2).visible = false
 		teleporter_disappear()
 		print(teleport_player.can_move)
